@@ -1,65 +1,54 @@
-ï»¿# ê°Å¸Å½Â¬ HyperFrames ê¢â¬â VêÂ­deos explicativos com Claude Code
+[![arckhe-skill-hyperframes-videos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skill-hyperframes-videos/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🎬 HyperFrames — Vídeos explicativos com Claude Code
 
-
-Curso completo, no formato **ARCKHÉ AI**, sobre a Skill **`video-explicativo`**: como criar vêÂ­deos
-explicativos narrados (HTML ê¢â â MP4) com o Claude Code e o framework [HyperFrames](https://github.com/heygen-com/hyperframes) ê¢â¬â
+Curso completo, no formato **ARCKHÉ AI**, sobre a Skill **`video-explicativo`**: como criar vídeos
+explicativos narrados (HTML → MP4) com o Claude Code e o framework [HyperFrames](https://github.com/heygen-com/hyperframes) —
 animados, em PT-BR, renderizados **localmente, sem chave de API**, nos formatos 16:9 (YouTube) e 9:16 (Shorts/Reels).
 
-> Este curso nasceu de um vêÂ­deo que foi, ele mesmo, **feito por uma Skill**.
+> Este curso nasceu de um vídeo que foi, ele mesmo, **feito por uma Skill**.
 
-## ê°Å¸ÅÂ Acesse o curso
+## 🌐 Acesse o curso
 
-**https://linnoff88-dev.github.io/arckhe-/**
+**https://linnoff88-dev.github.io/arckhe-skill-hyperframes-videos/**
 
-## ê°Å¸âÅ¡ As 4 trilhas
+## 📚 As 4 trilhas
 
 | Trilha | Tema | O que cobre |
 |--------|------|-------------|
-| ê°Å¸Â§Â© **T1 ê¢â¬â Skills no Claude Code** | Fundamentos | O que êÂ© uma Skill, o `SKILL.md`, `name` + `description`, divulgaêÂ§êÂ£o progressiva, onde vivem |
-| ê°Å¸Å½Â¬ **T2 ê¢â¬â Pipeline: HTML ê¢â â MP4** | PrêÂ¡tico | Setup, roteiro, narraêÂ§êÂ£o TTS (Kokoro), composiêÂ§êÂ£o em GSAP, lint/inspect, render 16:9 e 9:16 |
-| ê°Å¸âÂ§ **T3 ê¢â¬â Por dentro do skill** | AvanêÂ§ado | Estrutura do skill, house style dark premium, o gerador `build-index.mjs`, gotchas de produêÂ§êÂ£o |
-| ê°Å¸âÂ¡ **T4 ê¢â¬â AplicaêÂ§êÂµes & Prompts** | PrêÂ¡tico | YouTube, Shorts, onboarding, aulas, lanêÂ§amentos + biblioteca de prompts prontos |
+| 🧩 **T1 — Skills no Claude Code** | Fundamentos | O que é uma Skill, o `SKILL.md`, `name` + `description`, divulgação progressiva, onde vivem |
+| 🎬 **T2 — Pipeline: HTML → MP4** | Prático | Setup, roteiro, narração TTS (Kokoro), composição em GSAP, lint/inspect, render 16:9 e 9:16 |
+| 🔧 **T3 — Por dentro do skill** | Avançado | Estrutura do skill, house style dark premium, o gerador `build-index.mjs`, gotchas de produção |
+| 💡 **T4 — Aplicações & Prompts** | Prático | YouTube, Shorts, onboarding, aulas, lançamentos + biblioteca de prompts prontos |
 
-## ê°Å¸âÂ¦ A Skill
+## 📦 A Skill
 
-A Skill `video-explicativo` estêÂ¡ incluêÂ­da neste repositêÂ³rio:
+A Skill `video-explicativo` está incluída neste repositório:
 
-- Pasta navegêÂ¡vel: [`skill/video-explicativo/`](skill/video-explicativo/)
+- Pasta navegável: [`skill/video-explicativo/`](skill/video-explicativo/)
 - Download: [`downloads/video-explicativo.zip`](downloads/video-explicativo.zip)
 
-Instale copiando a pasta para `~/.claude/skills/` (global) ou `.claude/skills/` (projeto) e peêÂ§a um vêÂ­deo
-ao Claude Code: *"faêÂ§a um vêÂ­deo explicativo sobre X, em 16:9 e 9:16, terminando com a CTA do ARCKHÉ AI."*
+Instale copiando a pasta para `~/.claude/skills/` (global) ou `.claude/skills/` (projeto) e peça um vídeo
+ao Claude Code: *"faça um vídeo explicativo sobre X, em 16:9 e 9:16, terminando com a CTA do ARCKHÉ AI."*
 
 ### Stack
-- **HyperFrames** (HTML ê¢â â MP4 via Chrome headless + FFmpeg)
+- **HyperFrames** (HTML → MP4 via Chrome headless + FFmpeg)
 - **Kokoro** (TTS local PT-BR, voz `pf_dora`, sem chave de API)
-- **GSAP** (animaêÂ§êÂ£o das cenas)
+- **GSAP** (animação das cenas)
 
-## ê°Å¸ââê¯Â¸Â Estrutura do repositêÂ³rio
+## 🗂️ Estrutura do repositório
 
 ```
 index.html                 # Landing
 curso/
-  index.html               # êÂndice das trilhas
+  index.html               # Índice das trilhas
   trilha1..4/
-    index.html             # êÂndice da trilha (mapa + mêÂ³dulos)
-    modulo-X-Y.html        # PêÂ¡ginas de mêÂ³dulo (16 no total)
-skill/video-explicativo/   # A Skill, navegêÂ¡vel
+    index.html             # Índice da trilha (mapa + módulos)
+    modulo-X-Y.html        # Páginas de módulo (16 no total)
+skill/video-explicativo/   # A Skill, navegável
 downloads/                 # .zip da Skill
 ```
 
 ---
 
-ConteêÂºdo do [**ARCKHÉ AI**](https://ARCKHÉ AI) êÂ· 2026
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Conteúdo do [**ARCKHÉ AI**](https://linnoff88-dev.github.io/arckhe-skill-hyperframes-videos) · 2026
