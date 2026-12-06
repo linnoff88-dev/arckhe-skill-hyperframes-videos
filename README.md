@@ -51,4 +51,4 @@ downloads/                 # .zip da Skill
 
 ---
 
-Conteúdo do [**ARCKHÉ AI**](https://linnoff88-dev.github.io/arckhe-skill-hyperframes-videos) · 2026
+Conteúdo do [**ARCKHÉ AI**](https://linnoff88-dev.github.io/arckhe-skill-hyperframes-videos/) · 2026
